@@ -1,0 +1,1 @@
+researches.json is what I would consider to be the "meat" of Vault Research. Here, you'll define most of your researches, including what mods a research locks, what actions are restricted by the research, its name, and its cost.
