@@ -18,11 +18,13 @@ Currently, Vault Research has what I'd consider to be all the basic configurabil
 * Mutually exclusive research (researching one makes others un-researchable)
 * Custom icons for research (16x16)
 * Gating research by amount researched (i.e. a Research that can only be researched once you've spent 30 research points)
+* Dimension-locking based on Research
+* Teams System
 
 There are, however, some things that you can't configure. These are coming in the near future, but are currently unavailable:
 * Multiple research tabs for organization
-* Dimension-locking based on Research
-* Teams System
+
+For information on how to configure this mod, check out the rest of the wiki. I **highly recommend** looking at the default configs that are generated when you load the game while you do so. Most information should be on this wiki, but anything you can't figure out can probably be uncovered from looking at the defaults.
 
 At the moment, this wiki is under construction. For information on how to configure this mod beyond what's available on this wiki, download the mod and go to the config folder. In there is a vault_research folder, and you can look at the following files to see examples on how to configure the mod:
 * researches.json (defines cost of research, modIDs restricted, individual restrictions, and research name)
