@@ -26,7 +26,7 @@ There are, however, some things that you can't configure. These are coming in th
 
 For information on how to configure this mod, check out the rest of the wiki. I **highly recommend** looking at the default configs that are generated when you load the game while you do so. Most information should be on this wiki, but anything you can't figure out can probably be uncovered from looking at the defaults.
 
-At the moment, this wiki is under construction. For information on how to configure this mod beyond what's available on this wiki, download the mod and go to the config folder. In there is a vault_research folder, and you can look at the following files to see examples on how to configure the mod:
+For information on how to configure this mod beyond what's available on this wiki, download the mod and go to the config folder. In there is a vault_research folder, and you can look at the following files to see examples on how to configure the mod:
 * researches.json (defines cost of research, modIDs restricted, individual restrictions, and research name)
 * researches_gui_styles.json (defines position on the screen, shape (rectangle or star), and icon (texture))
 * skill_descriptions.json (descriptions for each research)
