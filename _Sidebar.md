@@ -1,0 +1,10 @@
+# Research Configs (in config/vault_research/)
+## [researches.json](https://github.com/TrashCasterMage/Mod-Vault/wiki/researches.json)
+## [researches_gui_styles.json](https://github.com/TrashCasterMage/Mod-Vault/wiki/researches_gui_styles.json)
+## [skill_descriptions.json](https://github.com/TrashCasterMage/Mod-Vault/wiki/skill_descriptions.json)
+## [skill_gates.json](https://github.com/TrashCasterMage/Mod-Vault/wiki/skill_gates.json)
+## [vault_levels.json](https://github.com/TrashCasterMage/Mod-Vault/wiki/vault_level.json)
+# Common Config (in config/)
+## [vault_research-common.toml](https://github.com/TrashCasterMage/Mod-Vault/wiki/vault_research-common.toml)
+# Resource Pack Info
+## [resource pack](https://github.com/TrashCasterMage/Mod-Vault/wiki/Resource-Pack)
