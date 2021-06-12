@@ -30,6 +30,7 @@ You can also use resource packs to modify the language used by the mod. Your lan
   "overlay.requires_research.interact_block": "You need to research %s in order to interact with this block.",
   "overlay.requires_research.interact_entity": "You need to research %s in order to interact with this entity.",
   "overlay.requires_research.dimension": "You need to research %s in order to travel to this dimension.",
+  "overlay.requires_research.equip": "You need to research %s in order to equip this item.",
   "dialog.research.already_unlocked": "Researched",
   "dialog.research.unlock": "Research",
   "overlay.unspent_points.singular": " unspent research point",
@@ -70,6 +71,8 @@ Below is a list of each item in the lang file, and what it corresponds to.
 * **"overlay.requires_research.interact_entity":** The overlay text that pops up when you attempt to interact with/right click on an entity that you haven't researched.
 
 * **"overlay.requires_research.dimension":** The overlay text that pops up when you attempt to travel to a dimension that you haven't researched.
+
+* **"overlay.requires_research.equip":** The overlay text that pops up when you attempt to equip an item that you haven't researched.
 
 * **"dialog.research.already_unlocked":** In the research menu, the text that appears on the research button when you've already unlocked that research.
 
