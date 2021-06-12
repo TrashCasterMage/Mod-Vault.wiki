@@ -34,7 +34,8 @@ For this section, you're going to need a series of list elements that tell the r
       "USABILITY": false,
       "BLOCK_INTERACTABILITY": false,
       "DIMENSION_TRAVEL": false,
-      "ENTITY_INTERACTABILITY": false
+      "ENTITY_INTERACTABILITY": false,
+      "EQUIP": false
     }
   },
   "name": "Research Name",
@@ -57,7 +58,8 @@ The modids should be replaced with the IDs of the mods you want to lock behind t
       "USABILITY": true,
       "BLOCK_INTERACTABILITY": false,
       "DIMENSION_TRAVEL": false,
-      "ENTITY_INTERACTABILITY": false
+      "ENTITY_INTERACTABILITY": false,
+      "EQUIP": false
     }
   },
   "name": "Research Name",
@@ -134,7 +136,8 @@ Generally, it's pretty similar to mod researches, except rather than declaring e
         "CRAFTABILITY": true,
         "ENTITY_HITTABILITY": true,
         "BLOCK_HITTABILITY": true,
-        "USABILITY": true
+        "USABILITY": true,
+        "EQUIP": true
       }
     }
   },
@@ -177,3 +180,4 @@ The following are the different types of restrictions currently in Vault Researc
 * **BLOCK_INTERACTABILITY:** For blocks, stops the player from interacting with (right-clicking on) the block. For items, stops the player from interacting with any blocks while using the item.
 * **DIMENSION_TRAVEL:** For dimensions, stops the player from being able to travel to that dimension (WARNING: This is dangerous with the end due to the lava pool underneath the portal).
 * **ENTITY_INTERACTABILITY:** For entities, stops the player from interacting with (right-clicking on) the entity. For items, stops the player from interacting with any entities while using the item.
+* **EQUIP:** For items, stops the player from holding the item (in main or off-hand), and stops the player from equipping the item as armor.
