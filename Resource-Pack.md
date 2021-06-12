@@ -15,6 +15,11 @@ You can also use resource packs to modify the language used by the mod. Your lan
 
 ```
 {
+  "itemGroup.vault_research": "Vault Research",
+  "item.vault_research.research_orb": "Research Orb",
+  "item.vault_research.orb_frame": "Research Frame",
+  "item.vault_research.research_shard": "Research Shard",
+  "item.vault_research.research_essence": "Research Essence",
   "key.category.vault_research": "Vault Research",
   "key.vault_research.open_ability_tree": "Open Research Menu",
   "tooltip.requires_research": "Requires Research:",
@@ -35,6 +40,16 @@ You can also use resource packs to modify the language used by the mod. Your lan
 }
 ```
 Below is a list of each item in the lang file, and what it corresponds to.
+
+* **"itemGroup.vault_research":** The name of the creative tab of the mod.
+
+* **"item.vault_research.research_orb":** The name of the research orb item.
+
+* **"item.vault_research.orb_frame":** The name of the orb frame item
+
+* **"item.vault_research.research_shard":** The name of the research shard item.
+
+* **"item.vault_research.research_essence":** The name of the research essence item.
 
 * **"key.category.vault_research":** The name of the category in the keybindings menu.
 
